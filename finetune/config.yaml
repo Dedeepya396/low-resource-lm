@@ -1,0 +1,64 @@
+# =============================================================================
+# config.yaml — single source of truth for a finetuning + attention-analysis run
+# =============================================================================
+# Model H = Telugu pretrained checkpoint
+# Model L = Nepali pretrained checkpoint
+# Each is its own custom LanguageModel (see model.py) loaded from a .pt file
+# shaped {"config": {...}, "model_state_dict": {...}}, with its own fixed
+# SentencePiece tokenizer. Update the paths below to your real files.
+# =============================================================================
+
+run_name: "phase3_finetune_and_attention"
+seed: 42
+
+models:
+  H:
+    label: "Model H (Telugu)"
+    language: "telugu"
+    pretrained_checkpoint: "telugu_step_30600.pt"   # <-- set to your real path
+    tokenizer: "telugu_bpe_8k.model"                                # <-- set to your real path
+    train_file: "data/te_train.jsonl"
+    test_file: "data/te_test.jsonl"
+  L:
+    label: "Model L (Nepali)"
+    language: "nepali"
+    pretrained_checkpoint: "nepali_step_30600.pt"     # matches your evaluation script
+    tokenizer: "bpe_7000.model"                                    # matches your evaluation script
+    train_file: "data/ne_train.jsonl"
+    test_file: "data/ne_test.jsonl"
+
+# train_file / test_file are JSONL synthetic-reasoning examples, e.g.:
+#   {"id": "ne-train-000005", "language": "ne", "template_kind": "transitive",
+#    "attribute": "height_cm", "entities": [...], "question": "...", "answer": "...",
+#    "reasoning": "..."}
+# Only "question" and "answer" are used for training/scoring; "template_kind"
+# is used to stratify accuracy by reasoning type in evaluate.py.
+
+finetune:
+  output_dir: "checkpoints/finetuned"
+  num_epochs: 3
+  batch_size: 8
+  grad_accum_steps: 1
+  learning_rate: 2.0e-5
+  warmup_ratio: 0.03
+  weight_decay: 0.01
+  grad_clip_norm: 1.0
+  max_seq_len_override: null   # null = use each model's own config["max_seq_len"]
+  save_every_steps: 500        # also always saves at end of every epoch
+  log_every_steps: 20
+  resume: true                 # auto-resume from the latest {model}_step_*.pt if present
+
+evaluation:
+  max_new_tokens: 64
+  num_qualitative_examples: 10   # successes + failures each, saved to report
+
+attention_analysis:
+  layers: "auto"                 # "auto" = layer 0 (early) and layer n_layers-1 (late); or e.g. [0, 6, 11]
+  heads_to_plot: [0, 1, 2, 3]     # individual per-head heatmaps to save (in addition to the head-averaged one)
+  prompt_set_file: "data/comparative_reasoning_prompts.jsonl"
+  output_dir: "outputs/attention_analysis"
+
+drive:
+  links:
+    H: "https://drive.google.com/REPLACE_ME_MODEL_H_TELUGU"
+    L: "https://drive.google.com/REPLACE_ME_MODEL_L_NEPALI"

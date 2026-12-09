@@ -1,0 +1,120 @@
+Found 4 GPUs.
+[W829 15:20:09.840174313 Utils.hpp:165] Warning: Environment variable NCCL_BLOCKING_WAIT is deprecated; use TORCH_NCCL_BLOCKING_WAIT instead (function operator())
+[W829 15:20:09.840208940 Utils.hpp:136] Warning: Environment variable NCCL_ASYNC_ERROR_HANDLING is deprecated; use TORCH_NCCL_ASYNC_ERROR_HANDLING instead (function operator())
+[W829 15:20:09.842849910 Utils.hpp:165] Warning: Environment variable NCCL_BLOCKING_WAIT is deprecated; use TORCH_NCCL_BLOCKING_WAIT instead (function operator())
+[W829 15:20:09.842881425 Utils.hpp:136] Warning: Environment variable NCCL_ASYNC_ERROR_HANDLING is deprecated; use TORCH_NCCL_ASYNC_ERROR_HANDLING instead (function operator())
+[W829 15:20:09.851590276 Utils.hpp:165] Warning: Environment variable NCCL_BLOCKING_WAIT is deprecated; use TORCH_NCCL_BLOCKING_WAIT instead (function operator())
+[W829 15:20:09.851616536 Utils.hpp:136] Warning: Environment variable NCCL_ASYNC_ERROR_HANDLING is deprecated; use TORCH_NCCL_ASYNC_ERROR_HANDLING instead (function operator())
+[W829 15:20:09.856636760 Utils.hpp:165] Warning: Environment variable NCCL_BLOCKING_WAIT is deprecated; use TORCH_NCCL_BLOCKING_WAIT instead (function operator())
+[W829 15:20:09.856678017 Utils.hpp:136] Warning: Environment variable NCCL_ASYNC_ERROR_HANDLING is deprecated; use TORCH_NCCL_ASYNC_ERROR_HANDLING instead (function operator())
+
+Model parameters: 26,597,760 total (26.60M) | 26,597,760 trainable
+
+[rank0]:[W829 15:20:10.806597360 Utils.hpp:111] Warning: Environment variable NCCL_BLOCKING_WAIT is deprecated; use TORCH_NCCL_BLOCKING_WAIT instead (function operator())
+[rank1]:[W829 15:20:10.806888548 Utils.hpp:111] Warning: Environment variable NCCL_BLOCKING_WAIT is deprecated; use TORCH_NCCL_BLOCKING_WAIT instead (function operator())
+[rank2]:[W829 15:20:10.809182874 Utils.hpp:111] Warning: Environment variable NCCL_BLOCKING_WAIT is deprecated; use TORCH_NCCL_BLOCKING_WAIT instead (function operator())
+[rank3]:[W829 15:20:10.810228797 Utils.hpp:111] Warning: Environment variable NCCL_BLOCKING_WAIT is deprecated; use TORCH_NCCL_BLOCKING_WAIT instead (function operator())
+
+Max steps: 30000 | starting from step 0
+
+Step 100 | Loss 6.0339 | Tokens 1,638,400 | Tok/s 48,292
+Step 200 | Loss 5.5540 | Tokens 3,276,800 | Tok/s 48,334
+Step 300 | Loss 5.1092 | Tokens 4,915,200 | Tok/s 48,334
+Step 400 | Loss 4.8333 | Tokens 6,553,600 | Tok/s 48,329
+Step 500 | Loss 4.4923 | Tokens 8,192,000 | Tok/s 48,328
+Step 600 | Loss 6.3703 | Tokens 9,830,400 | Tok/s 48,255
+Step 700 | Loss 3.7305 | Tokens 11,468,800 | Tok/s 47,222
+Step 800 | Loss 5.0167 | Tokens 13,107,200 | Tok/s 47,369
+Step 900 | Loss 0.5550 | Tokens 14,745,600 | Tok/s 47,480
+Step 1000 | Loss 0.9155 | Tokens 16,384,000 | Tok/s 47,553
+Step 1100 | Loss 0.6425 | Tokens 18,022,400 | Tok/s 47,602
+Step 1200 | Loss 0.4377 | Tokens 19,660,800 | Tok/s 47,032
+Step 1300 | Loss 0.6215 | Tokens 21,299,200 | Tok/s 47,122
+Step 1400 | Loss 0.4714 | Tokens 22,937,600 | Tok/s 47,197
+Step 1500 | Loss 0.3019 | Tokens 24,576,000 | Tok/s 47,265
+Step 1600 | Loss 0.3193 | Tokens 26,214,400 | Tok/s 47,333
+Step 1700 | Loss 0.8155 | Tokens 27,852,800 | Tok/s 46,990
+Step 1800 | Loss 0.3541 | Tokens 29,491,200 | Tok/s 46,978
+Step 1900 | Loss 4.3048 | Tokens 31,129,600 | Tok/s 46,933
+Step 2000 | Loss 1.1259 | Tokens 32,768,000 | Tok/s 46,890
+Checkpoint saved and verified: checkpoints/telugu_step_2000.pt
+Step 2100 | Loss 0.4721 | Tokens 34,406,400 | Tok/s 46,635
+Step 2200 | Loss 0.3028 | Tokens 36,044,800 | Tok/s 46,604
+Step 2300 | Loss 0.3789 | Tokens 37,683,200 | Tok/s 46,317
+Step 2400 | Loss 1.5831 | Tokens 39,321,600 | Tok/s 46,317
+Step 2500 | Loss 4.5782 | Tokens 40,960,000 | Tok/s 46,384
+Step 2600 | Loss 3.3209 | Tokens 42,598,400 | Tok/s 46,467
+Step 2700 | Loss 4.5362 | Tokens 44,236,800 | Tok/s 46,545
+Step 2800 | Loss 4.7505 | Tokens 45,875,200 | Tok/s 46,425
+Step 2900 | Loss 4.8053 | Tokens 47,513,600 | Tok/s 46,448
+Step 3000 | Loss 4.7923 | Tokens 49,152,000 | Tok/s 46,505
+Step 3100 | Loss 4.6443 | Tokens 50,790,400 | Tok/s 46,562
+Step 3200 | Loss 3.6479 | Tokens 52,428,800 | Tok/s 46,609
+Step 3300 | Loss 4.0171 | Tokens 54,067,200 | Tok/s 46,656
+Step 3400 | Loss 4.1772 | Tokens 55,705,600 | Tok/s 46,553
+Step 3500 | Loss 4.2031 | Tokens 57,344,000 | Tok/s 46,595
+Step 3600 | Loss 3.8651 | Tokens 58,982,400 | Tok/s 46,636
+Step 3700 | Loss 4.2629 | Tokens 60,620,800 | Tok/s 46,674
+Step 3800 | Loss 3.5732 | Tokens 62,259,200 | Tok/s 46,595
+Step 3900 | Loss 3.8015 | Tokens 63,897,600 | Tok/s 46,636
+Step 4000 | Loss 4.3350 | Tokens 65,536,000 | Tok/s 46,677
+Checkpoint saved and verified: checkpoints/telugu_step_4000.pt
+Step 4100 | Loss 4.0124 | Tokens 67,174,400 | Tok/s 46,599
+Step 4200 | Loss 3.8743 | Tokens 68,812,800 | Tok/s 46,561
+Step 4300 | Loss 3.8828 | Tokens 70,451,200 | Tok/s 46,567
+Step 4400 | Loss 3.6412 | Tokens 72,089,600 | Tok/s 46,588
+Step 4500 | Loss 3.7611 | Tokens 73,728,000 | Tok/s 46,572
+Step 4600 | Loss 3.0441 | Tokens 75,366,400 | Tok/s 46,612
+Step 4700 | Loss 3.7497 | Tokens 77,004,800 | Tok/s 46,651
+Step 4800 | Loss 3.8483 | Tokens 78,643,200 | Tok/s 46,650
+Step 4900 | Loss 3.6129 | Tokens 80,281,600 | Tok/s 46,687
+Step 5000 | Loss 3.4492 | Tokens 81,920,000 | Tok/s 46,692
+Step 5100 | Loss 3.6464 | Tokens 83,558,400 | Tok/s 46,679
+Step 5200 | Loss 3.5670 | Tokens 85,196,800 | Tok/s 46,712
+Step 5300 | Loss 2.9078 | Tokens 86,835,200 | Tok/s 46,742
+Step 5400 | Loss 3.7661 | Tokens 88,473,600 | Tok/s 46,773
+Step 5500 | Loss 3.6740 | Tokens 90,112,000 | Tok/s 46,711
+Step 5600 | Loss 3.3270 | Tokens 91,750,400 | Tok/s 46,740
+Step 5700 | Loss 3.5606 | Tokens 93,388,800 | Tok/s 46,765
+Step 5800 | Loss 3.5733 | Tokens 95,027,200 | Tok/s 46,790
+Step 5900 | Loss 3.7005 | Tokens 96,665,600 | Tok/s 46,816
+Step 6000 | Loss 3.5371 | Tokens 98,304,000 | Tok/s 46,795
+Checkpoint saved and verified: checkpoints/telugu_step_6000.pt
+Step 6100 | Loss 3.8093 | Tokens 99,942,400 | Tok/s 46,688
+Step 6200 | Loss 3.9921 | Tokens 101,580,800 | Tok/s 46,715
+Step 6300 | Loss 4.3147 | Tokens 103,219,200 | Tok/s 46,740
+Step 6400 | Loss 3.5291 | Tokens 104,857,600 | Tok/s 46,765
+Step 6500 | Loss 4.4880 | Tokens 106,496,000 | Tok/s 46,788
+Step 6600 | Loss 3.7483 | Tokens 108,134,400 | Tok/s 46,809
+Step 6700 | Loss 4.3514 | Tokens 109,772,800 | Tok/s 46,795
+Step 6800 | Loss 3.6237 | Tokens 111,411,200 | Tok/s 46,801
+Step 6900 | Loss 3.5746 | Tokens 113,049,600 | Tok/s 46,830
+Step 7000 | Loss 4.1910 | Tokens 114,688,000 | Tok/s 46,854
+Step 7100 | Loss 4.1009 | Tokens 116,326,400 | Tok/s 46,886
+Step 7200 | Loss 4.1722 | Tokens 117,964,800 | Tok/s 46,884
+Step 7300 | Loss 4.8159 | Tokens 119,603,200 | Tok/s 46,899
+Step 7400 | Loss 4.4985 | Tokens 121,241,600 | Tok/s 46,921
+Step 7500 | Loss 4.5155 | Tokens 122,880,000 | Tok/s 46,905
+Step 7600 | Loss 4.0928 | Tokens 124,518,400 | Tok/s 46,920
+Step 7700 | Loss 4.4760 | Tokens 126,156,800 | Tok/s 46,935
+Step 7800 | Loss 4.1877 | Tokens 127,795,200 | Tok/s 46,937
+Step 7900 | Loss 4.3568 | Tokens 129,433,600 | Tok/s 46,949
+Step 8000 | Loss 4.2533 | Tokens 131,072,000 | Tok/s 46,942
+Rank 0: exception during training:
+Traceback (most recent call last):
+  File "/home2/rushwik_18/Ded/LMA/Telugu/train_telugu.py", line 412, in train
+    save_checkpoint(model, optimizer, epoch, global_step, average_local_loss, total_tokens)
+  File "/home2/rushwik_18/Ded/LMA/Telugu/train_telugu.py", line 271, in save_checkpoint
+    os.fsync(f.fileno())  # force bytes out of OS buffers onto disk
+    ^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 122] Disk quota exceeded
+
+Rank 0: process group destroyed, exiting cleanly.
+W0829 16:06:48.599000 2418507 torch/multiprocessing/spawn.py:169] Terminating process 2418547 via signal SIGTERM
+W0829 16:06:48.601000 2418507 torch/multiprocessing/spawn.py:169] Terminating process 2418548 via signal SIGTERM
+W0829 16:06:48.602000 2418507 torch/multiprocessing/spawn.py:169] Terminating process 2418549 via signal SIGTERM
+Traceback (most recent call last):
+  File "/home2/rushwik_18/Ded/LMA/Telugu/train_telugu.py", line 454, in <module>
+    main()
+  File "/home2/rushwik_18/Ded/LMA/Telugu/train_telugu.py", line 450, in main
+    mp.spawn(train, args=(NUM_GPUS,), nprocs=NUM_GPUS,

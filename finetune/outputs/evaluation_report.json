@@ -1,0 +1,462 @@
+{
+  "H": {
+    "label": "Model H (Telugu)",
+    "language": "telugu",
+    "pretrained_accuracy": 0.002,
+    "finetuned_accuracy": 0.226,
+    "delta": 0.224,
+    "n_test": 500,
+    "pretrained_by_template_kind": {
+      "two_compare": {
+        "accuracy": 0.0,
+        "n": 219
+      },
+      "three_order": {
+        "accuracy": 0.0,
+        "n": 176
+      },
+      "transitive": {
+        "accuracy": 0.018518518518518517,
+        "n": 54
+      },
+      "two_yesno": {
+        "accuracy": 0.0,
+        "n": 51
+      }
+    },
+    "finetuned_by_template_kind": {
+      "two_compare": {
+        "accuracy": 0.2465753424657534,
+        "n": 219
+      },
+      "three_order": {
+        "accuracy": 0.14204545454545456,
+        "n": 176
+      },
+      "transitive": {
+        "accuracy": 0.1111111111111111,
+        "n": 54
+      },
+      "two_yesno": {
+        "accuracy": 0.5490196078431373,
+        "n": 51
+      }
+    },
+    "qualitative_successes": [
+      {
+        "id": "te-test-005892",
+        "template_kind": "three_order",
+        "attribute": "price_rs",
+        "question": "ప్రియకి 1008 రూపాయలు, శ్రీదేవికి 1369 రూపాయలు, మంజులకి 3810 రూపాయలు ధర ఉంది. ఈ ముగ్గురిలో మధ్యస్థంగా ఉన్నవారు ఎవరు?",
+        "answer": "శ్రీదేవి",
+        "prediction": "శ్రీదేవి",
+        "correct": true
+      },
+      {
+        "id": "te-test-005588",
+        "template_kind": "two_compare",
+        "attribute": "age_years",
+        "question": "శ్రీదేవి వయస్సు 73 సంవత్సరాలు, విజయ్ వయస్సు 12 సంవత్సరాలు. వీరిద్దరిలో ఎవరికి వయస్సు ఎక్కువ?",
+        "answer": "శ్రీదేవి",
+        "prediction": "శ్రీదేవి",
+        "correct": true
+      },
+      {
+        "id": "te-test-005546",
+        "template_kind": "two_compare",
+        "attribute": "price_rs",
+        "question": "మంజుల ధర 4259 రూపాయలు, శ్రీదేవి ధర 825 రూపాయలు. వీరిద్దరిలో ఎవరికి ధర తక్కువ?",
+        "answer": "శ్రీదేవి",
+        "prediction": "శ్రీదేవి",
+        "correct": true
+      },
+      {
+        "id": "te-test-005959",
+        "template_kind": "two_yesno",
+        "attribute": "price_rs",
+        "question": "రామకృష్ణ ధర 1381 రూపాయలు, ప్రియ ధర 3766 రూపాయలు. రామకృష్ణ, ప్రియ కంటే ధరలో ఎక్కువగా ఉన్నారా? అవును/కాదు చెప్పండి.",
+        "answer": "కాదు",
+        "prediction": "కాదు",
+        "correct": true
+      },
+      {
+        "id": "te-test-005715",
+        "template_kind": "transitive",
+        "attribute": "height_cm",
+        "question": "విజయ్ కంటే శ్రీదేవి ఎత్తులో ఎక్కువ. వసంత కంటే విజయ్ ఎత్తులో ఎక్కువ. అయితే శ్రీదేవి, విజయ్, వసంత ముగ్గురిలో అందరికంటే ఎక్కువ ఎత్తు ఉన్నవారు ఎవరు?",
+        "answer": "శ్రీదేవి",
+        "prediction": "శ్రీదేవి",
+        "correct": true
+      },
+      {
+        "id": "te-test-005693",
+        "template_kind": "three_order",
+        "attribute": "price_rs",
+        "question": "శ్రీదేవి ధర 983 రూపాయలు, ప్రియ ధర 416 రూపాయలు, రామకృష్ణ ధర 840 రూపాయలు. ముగ్గురిలో అందరికంటే ఎక్కువ ధర ఉన్నవారు ఎవరు?",
+        "answer": "శ్రీదేవి",
+        "prediction": "శ్రీదేవి",
+        "correct": true
+      },
+      {
+        "id": "te-test-005671",
+        "template_kind": "two_compare",
+        "attribute": "age_years",
+        "question": "వసంత వయస్సు 71 సంవత్సరాలు, శ్రీదేవి వయస్సు 83 సంవత్సరాలు. వీరిద్దరిలో ఎవరికి వయస్సు ఎక్కువ?",
+        "answer": "శ్రీదేవి",
+        "prediction": "శ్రీదేవి",
+        "correct": true
+      },
+      {
+        "id": "te-test-005596",
+        "template_kind": "two_compare",
+        "attribute": "distance_km",
+        "question": "ప్రియకి 453 కి.మీ. దూరం, శ్రీదేవికి 46 కి.మీ. దూరం ఉంటే, తక్కువ దూరం ఉన్నవారు ఎవరు?",
+        "answer": "శ్రీదేవి",
+        "prediction": "శ్రీదేవి",
+        "correct": true
+      },
+      {
+        "id": "te-test-005585",
+        "template_kind": "two_yesno",
+        "attribute": "price_rs",
+        "question": "ప్రియ ధర 4095 రూపాయలు, శ్రీదేవి ధర 4295 రూపాయలు. ప్రియ, శ్రీదేవి కంటే ధరలో ఎక్కువగా ఉన్నారా? అవును/కాదు చెప్పండి.",
+        "answer": "కాదు",
+        "prediction": "కాదు",
+        "correct": true
+      },
+      {
+        "id": "te-test-005924",
+        "template_kind": "two_yesno",
+        "attribute": "price_rs",
+        "question": "ప్రియ ధర 242 రూపాయలు, మంజుల ధర 1500 రూపాయలు. ప్రియ, మంజుల కంటే ధరలో ఎక్కువగా ఉన్నారా? అవును/కాదు చెప్పండి.",
+        "answer": "కాదు",
+        "prediction": "కాదు",
+        "correct": true
+      }
+    ],
+    "qualitative_failures": [
+      {
+        "id": "te-test-006029",
+        "template_kind": "three_order",
+        "attribute": "price_rs",
+        "question": "వసంత ధర 1141 రూపాయలు, రామకృష్ణ ధర 2162 రూపాయలు, ప్రియ ధర 4761 రూపాయలు. ముగ్గురిలో అందరికంటే ఎక్కువ ధర ఉన్నవారు ఎవరు?",
+        "answer": "ప్రియ",
+        "prediction": "స్వాతి",
+        "correct": false
+      },
+      {
+        "id": "te-test-005895",
+        "template_kind": "two_compare",
+        "attribute": "price_rs",
+        "question": "మంజుల ధర 630 రూపాయలు, వసంత ధర 1490 రూపాయలు. వీరిద్దరిలో ఎవరికి ధర తక్కువ?",
+        "answer": "మంజుల",
+        "prediction": "సమానం",
+        "correct": false
+      },
+      {
+        "id": "te-test-005579",
+        "template_kind": "three_order",
+        "attribute": "price_rs",
+        "question": "వసంతకి 2757 రూపాయలు, ప్రియకి 2701 రూపాయలు, మంజులకి 2761 రూపాయలు ధర ఉంది. ఈ ముగ్గురిలో మధ్యస్థంగా ఉన్నవారు ఎవరు?",
+        "answer": "వసంత",
+        "prediction": "స్వాతి",
+        "correct": false
+      },
+      {
+        "id": "te-test-005922",
+        "template_kind": "transitive",
+        "attribute": "height_cm",
+        "question": "శ్రీదేవి కంటే ప్రియ ఎత్తులో ఎక్కువ. విజయ్ కంటే శ్రీదేవి ఎత్తులో ఎక్కువ. అయితే ప్రియ, శ్రీదేవి, విజయ్ ముగ్గురిలో అందరికంటే ఎక్కువ ఎత్తు ఉన్నవారు ఎవరు?",
+        "answer": "ప్రియ",
+        "prediction": "అర్జున్",
+        "correct": false
+      },
+      {
+        "id": "te-test-005813",
+        "template_kind": "transitive",
+        "attribute": "height_cm",
+        "question": "వసంత కంటే విజయ్ ఎత్తులో ఎక్కువ. మంజుల కంటే వసంత ఎత్తులో ఎక్కువ. అయితే విజయ్, వసంత, మంజుల ముగ్గురిలో అందరికంటే ఎక్కువ ఎత్తు ఉన్నవారు ఎవరు?",
+        "answer": "విజయ్",
+        "prediction": "మంజుల",
+        "correct": false
+      },
+      {
+        "id": "te-test-005540",
+        "template_kind": "transitive",
+        "attribute": "height_cm",
+        "question": "ప్రియ కంటే విజయ్ ఎత్తులో ఎక్కువ. మంజుల కంటే ప్రియ ఎత్తులో ఎక్కువ. అయితే విజయ్, ప్రియ, మంజుల ముగ్గురిలో అందరికంటే ఎక్కువ ఎత్తు ఉన్నవారు ఎవరు?",
+        "answer": "విజయ్",
+        "prediction": "మంజుల",
+        "correct": false
+      },
+      {
+        "id": "te-test-005539",
+        "template_kind": "transitive",
+        "attribute": "height_cm",
+        "question": "వసంత కంటే మంజుల ఎత్తులో ఎక్కువ. విజయ్ కంటే వసంత ఎత్తులో ఎక్కువ. అయితే మంజుల, వసంత, విజయ్ ముగ్గురిలో అందరికంటే ఎక్కువ ఎత్తు ఉన్నవారు ఎవరు?",
+        "answer": "మంజుల",
+        "prediction": "విజయ్",
+        "correct": false
+      },
+      {
+        "id": "te-test-005583",
+        "template_kind": "three_order",
+        "attribute": "age_years",
+        "question": "మంజుల వయస్సు 45 సంవత్సరాలు, శ్రీదేవి వయస్సు 66 సంవత్సరాలు, వసంత వయస్సు 85 సంవత్సరాలు. ముగ్గురిలో అందరికంటే ఎక్కువ వయస్సు ఉన్నవారు ఎవరు?",
+        "answer": "వసంత",
+        "prediction": "శ్రీదేవి",
+        "correct": false
+      },
+      {
+        "id": "te-test-005661",
+        "template_kind": "two_compare",
+        "attribute": "distance_km",
+        "question": "ప్రియ దూరం 680 కి.మీ., వసంత దూరం 74 కి.మీ.. వీరిద్దరిలో ఎవరికి దూరం ఎక్కువ?",
+        "answer": "ప్రియ",
+        "prediction": "సమానం",
+        "correct": false
+      },
+      {
+        "id": "te-test-005674",
+        "template_kind": "two_compare",
+        "attribute": "distance_km",
+        "question": "విజయ్కి 718 కి.మీ. దూరం, మంజులకి 216 కి.మీ. దూరం ఉంటే, తక్కువ దూరం ఉన్నవారు ఎవరు?",
+        "answer": "మంజుల",
+        "prediction": "సమానం",
+        "correct": false
+      }
+    ]
+  },
+  "L": {
+    "label": "Model L (Nepali)",
+    "language": "nepali",
+    "pretrained_accuracy": 0.03,
+    "finetuned_accuracy": 0.402,
+    "delta": 0.372,
+    "n_test": 500,
+    "pretrained_by_template_kind": {
+      "transitive": {
+        "accuracy": 0.09090909090909091,
+        "n": 99
+      },
+      "two_yesno": {
+        "accuracy": 0.0,
+        "n": 118
+      },
+      "two_compare": {
+        "accuracy": 0.03592814371257485,
+        "n": 167
+      },
+      "three_order": {
+        "accuracy": 0.0,
+        "n": 116
+      }
+    },
+    "finetuned_by_template_kind": {
+      "transitive": {
+        "accuracy": 0.7373737373737373,
+        "n": 99
+      },
+      "two_yesno": {
+        "accuracy": 0.8983050847457628,
+        "n": 118
+      },
+      "two_compare": {
+        "accuracy": 0.11976047904191617,
+        "n": 167
+      },
+      "three_order": {
+        "accuracy": 0.017241379310344827,
+        "n": 116
+      }
+    },
+    "qualitative_successes": [
+      {
+        "id": "ne-test-005938",
+        "template_kind": "transitive",
+        "attribute": "height_cm",
+        "question": "रमेश भन्दा शोभा को उचाइ बढी छ। यादव भन्दा रमेश को उचाइ बढी छ। शोभा र यादव मध्ये कसको उचाइ बढी छ?",
+        "answer": "शोभा",
+        "prediction": "शोभा",
+        "correct": true
+      },
+      {
+        "id": "ne-test-005589",
+        "template_kind": "two_yesno",
+        "attribute": "height_cm",
+        "question": "पार्वती को उचाइ 127 सेन्टिमिटर छ, शोभा को उचाइ 175 सेन्टिमिटर छ। के पार्वती र शोभा दुवैको उचाइ बराबर छ? हो/होइन भन्नुहोस्।",
+        "answer": "होइन",
+        "prediction": "होइन",
+        "correct": true
+      },
+      {
+        "id": "ne-test-005534",
+        "template_kind": "transitive",
+        "attribute": "distance_km",
+        "question": "शोभा भन्दा पदम को दूरी बढी छ। कल्पना भन्दा शोभा को दूरी बढी छ। पदम र कल्पना मध्ये कसको दूरी बढी छ?",
+        "answer": "पदम",
+        "prediction": "पदम",
+        "correct": true
+      },
+      {
+        "id": "ne-test-005996",
+        "template_kind": "two_yesno",
+        "attribute": "height_cm",
+        "question": "पार्वती को उचाइ 139 सेन्टिमिटर छ, यादव को उचाइ 190 सेन्टिमिटर छ। के पार्वती र यादव दुवैको उचाइ बराबर छ? हो/होइन भन्नुहोस्।",
+        "answer": "होइन",
+        "prediction": "होइन",
+        "correct": true
+      },
+      {
+        "id": "ne-test-005701",
+        "template_kind": "two_yesno",
+        "attribute": "height_cm",
+        "question": "यादव को उचाइ 143 सेन्टिमिटर छ, पार्वती को उचाइ 169 सेन्टिमिटर छ। के यादव र पार्वती दुवैको उचाइ बराबर छ? हो/होइन भन्नुहोस्।",
+        "answer": "होइन",
+        "prediction": "होइन",
+        "correct": true
+      },
+      {
+        "id": "ne-test-005672",
+        "template_kind": "transitive",
+        "attribute": "height_cm",
+        "question": "पार्वती भन्दा शोभा को उचाइ बढी छ। यादव भन्दा पार्वती को उचाइ बढी छ। शोभा र यादव मध्ये कसको उचाइ बढी छ?",
+        "answer": "शोभा",
+        "prediction": "शोभा",
+        "correct": true
+      },
+      {
+        "id": "ne-test-005654",
+        "template_kind": "transitive",
+        "attribute": "height_cm",
+        "question": "यादव भन्दा शोभा को उचाइ बढी छ। पार्वती भन्दा यादव को उचाइ बढी छ। शोभा र पार्वती मध्ये कसको उचाइ बढी छ?",
+        "answer": "शोभा",
+        "prediction": "शोभा",
+        "correct": true
+      },
+      {
+        "id": "ne-test-005606",
+        "template_kind": "two_yesno",
+        "attribute": "price_rs",
+        "question": "शोभा को मूल्य 3965 रुपैयाँ छ, रमेश को मूल्य 137 रुपैयाँ छ। के शोभा र रमेश दुवैको मूल्य बराबर छ? हो/होइन भन्नुहोस्।",
+        "answer": "होइन",
+        "prediction": "होइन",
+        "correct": true
+      },
+      {
+        "id": "ne-test-005994",
+        "template_kind": "transitive",
+        "attribute": "distance_km",
+        "question": "पदम भन्दा पार्वती को दूरी बढी छ। रमेश भन्दा पदम को दूरी बढी छ। पार्वती र रमेश मध्ये कसको दूरी बढी छ?",
+        "answer": "पार्वती",
+        "prediction": "पार्वती",
+        "correct": true
+      },
+      {
+        "id": "ne-test-005581",
+        "template_kind": "two_compare",
+        "attribute": "price_rs",
+        "question": "शोभा को मूल्य 2488 रुपैयाँ छ, रमेश को मूल्य 2488 रुपैयाँ छ। यी दुई मध्ये कसको मूल्य बढी छ?",
+        "answer": "बराबर",
+        "prediction": "बराबर",
+        "correct": true
+      }
+    ],
+    "qualitative_failures": [
+      {
+        "id": "ne-test-006026",
+        "template_kind": "two_compare",
+        "attribute": "price_rs",
+        "question": "पदम को मूल्य 2146 रुपैयाँ छ, पार्वती को मूल्य 3293 रुपैयाँ छ। यी दुई मध्ये कसको मूल्य बढी छ?",
+        "answer": "पार्वती",
+        "prediction": "बराबर",
+        "correct": false
+      },
+      {
+        "id": "ne-test-005601",
+        "template_kind": "two_compare",
+        "attribute": "weight_kg",
+        "question": "पदम लाई 77 किलोग्राम र पार्वती लाई 38 किलोग्राम तौल छ भने, कम तौल भएको को हो?",
+        "answer": "पार्वती",
+        "prediction": "बराबर",
+        "correct": false
+      },
+      {
+        "id": "ne-test-005905",
+        "template_kind": "two_compare",
+        "attribute": "weight_kg",
+        "question": "रमेश लाई 8 किलोग्राम र यादव लाई 72 किलोग्राम तौल छ भने, कम तौल भएको को हो?",
+        "answer": "रमेश",
+        "prediction": "बराबर",
+        "correct": false
+      },
+      {
+        "id": "ne-test-005554",
+        "template_kind": "two_compare",
+        "attribute": "price_rs",
+        "question": "पार्वती को मूल्य 29 रुपैयाँ छ, रमेश को मूल्य 1074 रुपैयाँ छ। यी दुई मध्ये कसको मूल्य कम छ?",
+        "answer": "पार्वती",
+        "prediction": "मोहन",
+        "correct": false
+      },
+      {
+        "id": "ne-test-005552",
+        "template_kind": "two_compare",
+        "attribute": "weight_kg",
+        "question": "रमेश लाई 120 किलोग्राम र पदम लाई 80 किलोग्राम तौल छ भने, कम तौल भएको को हो?",
+        "answer": "पदम",
+        "prediction": "मोहनलाई",
+        "correct": false
+      },
+      {
+        "id": "ne-test-005607",
+        "template_kind": "two_compare",
+        "attribute": "price_rs",
+        "question": "पार्वती को मूल्य 3786 रुपैयाँ छ, यादव को मूल्य 3786 रुपैयाँ छ। यी दुई मध्ये कसको मूल्य कम छ?",
+        "answer": "बराबर",
+        "prediction": "बराबरका",
+        "correct": false
+      },
+      {
+        "id": "ne-test-005708",
+        "template_kind": "transitive",
+        "attribute": "distance_km",
+        "question": "पदम भन्दा पार्वती को दूरी बढी छ। शोभा भन्दा पदम को दूरी बढी छ। पार्वती र शोभा मध्ये कसको दूरी बढी छ?",
+        "answer": "पार्वती",
+        "prediction": "पार्वतीले",
+        "correct": false
+      },
+      {
+        "id": "ne-test-005718",
+        "template_kind": "three_order",
+        "attribute": "distance_km",
+        "question": "पार्वती लाई 590 किलोमिटर, कल्पना लाई 659 किलोमिटर, पदम लाई 463 किलोमिटर दूरी छ। यी तीन मध्ये बीचको दूरी भएको को हो?",
+        "answer": "पार्वती",
+        "prediction": "बराबर",
+        "correct": false
+      },
+      {
+        "id": "ne-test-005988",
+        "template_kind": "two_compare",
+        "attribute": "price_rs",
+        "question": "पदम को मूल्य 1739 रुपैयाँ छ, रमेश को मूल्य 2320 रुपैयाँ छ। यी दुई मध्ये कसको मूल्य कम छ?",
+        "answer": "पदम",
+        "prediction": "बराबर",
+        "correct": false
+      },
+      {
+        "id": "ne-test-005546",
+        "template_kind": "two_compare",
+        "attribute": "price_rs",
+        "question": "यादव को मूल्य 4307 रुपैयाँ छ, कल्पना को मूल्य 3346 रुपैयाँ छ। यी दुई मध्ये कसको मूल्य बढी छ?",
+        "answer": "यादव",
+        "prediction": "बराबरका",
+        "correct": false
+      }
+    ]
+  },
+  "H_vs_L": {
+    "pretrained_gap_H_minus_L": -0.027999999999999997,
+    "finetuned_gap_H_minus_L": -0.17600000000000002
+  }
+}

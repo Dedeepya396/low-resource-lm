@@ -1,0 +1,339 @@
+Found 4 GPUs.
+[W916 03:34:06.997970968 Utils.hpp:164] Warning: Environment variable NCCL_BLOCKING_WAIT is deprecated; use TORCH_NCCL_BLOCKING_WAIT instead (function operator())
+[W916 03:34:06.997999422 Utils.hpp:135] Warning: Environment variable NCCL_ASYNC_ERROR_HANDLING is deprecated; use TORCH_NCCL_ASYNC_ERROR_HANDLING instead (function operator())
+[W916 03:34:06.012922116 Utils.hpp:164] Warning: Environment variable NCCL_BLOCKING_WAIT is deprecated; use TORCH_NCCL_BLOCKING_WAIT instead (function operator())
+[W916 03:34:06.012950074 Utils.hpp:135] Warning: Environment variable NCCL_ASYNC_ERROR_HANDLING is deprecated; use TORCH_NCCL_ASYNC_ERROR_HANDLING instead (function operator())
+[W916 03:34:06.016548461 Utils.hpp:164] Warning: Environment variable NCCL_BLOCKING_WAIT is deprecated; use TORCH_NCCL_BLOCKING_WAIT instead (function operator())
+[W916 03:34:06.016566823 Utils.hpp:135] Warning: Environment variable NCCL_ASYNC_ERROR_HANDLING is deprecated; use TORCH_NCCL_ASYNC_ERROR_HANDLING instead (function operator())
+[W916 03:34:06.017599961 Utils.hpp:164] Warning: Environment variable NCCL_BLOCKING_WAIT is deprecated; use TORCH_NCCL_BLOCKING_WAIT instead (function operator())
+[W916 03:34:06.017633095 Utils.hpp:135] Warning: Environment variable NCCL_ASYNC_ERROR_HANDLING is deprecated; use TORCH_NCCL_ASYNC_ERROR_HANDLING instead (function operator())
+
+[ABLATION] use_positional_embedding = False
+Model parameters: 25,587,072 total (25.59M) | 25,587,072 trainable
+
+[rank2]:[W916 03:34:07.955708909 Utils.hpp:110] Warning: Environment variable NCCL_BLOCKING_WAIT is deprecated; use TORCH_NCCL_BLOCKING_WAIT instead (function operator())
+[rank0]:[W916 03:34:07.960858339 Utils.hpp:110] Warning: Environment variable NCCL_BLOCKING_WAIT is deprecated; use TORCH_NCCL_BLOCKING_WAIT instead (function operator())
+[rank1]:[W916 03:34:07.962069821 Utils.hpp:110] Warning: Environment variable NCCL_BLOCKING_WAIT is deprecated; use TORCH_NCCL_BLOCKING_WAIT instead (function operator())
+[rank3]:[W916 03:34:07.962923121 Utils.hpp:110] Warning: Environment variable NCCL_BLOCKING_WAIT is deprecated; use TORCH_NCCL_BLOCKING_WAIT instead (function operator())
+Starting ablation run from scratch (fresh init, no resume).
+
+Max steps: 30600 | starting from step 0
+
+Step 100 | Loss 6.1947 | Tokens 1,638,400 | Tok/s 46,263
+Step 200 | Loss 5.3997 | Tokens 3,276,800 | Tok/s 46,450
+Step 300 | Loss 5.1114 | Tokens 4,915,200 | Tok/s 46,557
+Step 400 | Loss 4.9396 | Tokens 6,553,600 | Tok/s 46,564
+Step 500 | Loss 4.9087 | Tokens 8,192,000 | Tok/s 46,611
+Step 600 | Loss 4.6930 | Tokens 9,830,400 | Tok/s 46,612
+Step 700 | Loss 4.6080 | Tokens 11,468,800 | Tok/s 46,636
+Step 800 | Loss 4.5505 | Tokens 13,107,200 | Tok/s 46,639
+Step 900 | Loss 4.4259 | Tokens 14,745,600 | Tok/s 46,650
+Step 1000 | Loss 4.2709 | Tokens 16,384,000 | Tok/s 46,579
+Step 1100 | Loss 4.1985 | Tokens 18,022,400 | Tok/s 46,648
+Step 1200 | Loss 4.3086 | Tokens 19,660,800 | Tok/s 46,687
+Step 1300 | Loss 4.1760 | Tokens 21,299,200 | Tok/s 46,673
+Step 1400 | Loss 3.9629 | Tokens 22,937,600 | Tok/s 46,682
+Step 1500 | Loss 3.9899 | Tokens 24,576,000 | Tok/s 46,683
+Step 1600 | Loss 4.0334 | Tokens 26,214,400 | Tok/s 46,678
+Step 1700 | Loss 3.7777 | Tokens 27,852,800 | Tok/s 46,656
+Step 1800 | Loss 3.9308 | Tokens 29,491,200 | Tok/s 46,672
+Step 1900 | Loss 3.9152 | Tokens 31,129,600 | Tok/s 46,718
+Step 2000 | Loss 4.0071 | Tokens 32,768,000 | Tok/s 46,698
+Step 2100 | Loss 4.4367 | Tokens 34,406,400 | Tok/s 46,719
+Step 2200 | Loss 4.3009 | Tokens 36,044,800 | Tok/s 46,720
+Step 2300 | Loss 4.2676 | Tokens 37,683,200 | Tok/s 46,788
+Step 2400 | Loss 4.0419 | Tokens 39,321,600 | Tok/s 46,802
+Step 2500 | Loss 4.0871 | Tokens 40,960,000 | Tok/s 46,808
+Step 2600 | Loss 3.9066 | Tokens 42,598,400 | Tok/s 46,823
+Step 2700 | Loss 3.8449 | Tokens 44,236,800 | Tok/s 46,841
+Step 2800 | Loss 3.9620 | Tokens 45,875,200 | Tok/s 46,855
+Step 2900 | Loss 4.0828 | Tokens 47,513,600 | Tok/s 46,871
+Step 3000 | Loss 3.9660 | Tokens 49,152,000 | Tok/s 46,855
+Step 3100 | Loss 3.9600 | Tokens 50,790,400 | Tok/s 46,887
+Step 3200 | Loss 3.8396 | Tokens 52,428,800 | Tok/s 46,892
+Step 3300 | Loss 3.9694 | Tokens 54,067,200 | Tok/s 46,905
+Step 3400 | Loss 3.7826 | Tokens 55,705,600 | Tok/s 46,907
+Step 3500 | Loss 3.8320 | Tokens 57,344,000 | Tok/s 46,914
+Step 3600 | Loss 4.0061 | Tokens 58,982,400 | Tok/s 46,916
+Step 3700 | Loss 3.7619 | Tokens 60,620,800 | Tok/s 46,919
+Step 3800 | Loss 3.9810 | Tokens 62,259,200 | Tok/s 46,924
+Step 3900 | Loss 3.9167 | Tokens 63,897,600 | Tok/s 46,929
+Step 4000 | Loss 3.8369 | Tokens 65,536,000 | Tok/s 46,916
+Step 4100 | Loss 3.6704 | Tokens 67,174,400 | Tok/s 46,941
+Step 4200 | Loss 3.8231 | Tokens 68,812,800 | Tok/s 46,958
+Step 4300 | Loss 4.3849 | Tokens 70,451,200 | Tok/s 46,985
+Step 4400 | Loss 3.9504 | Tokens 72,089,600 | Tok/s 47,009
+Step 4500 | Loss 4.3524 | Tokens 73,728,000 | Tok/s 47,037
+Step 4600 | Loss 3.9666 | Tokens 75,366,400 | Tok/s 47,039
+Step 4700 | Loss 3.6737 | Tokens 77,004,800 | Tok/s 47,011
+Step 4800 | Loss 3.9026 | Tokens 78,643,200 | Tok/s 46,968
+Step 4900 | Loss 3.9773 | Tokens 80,281,600 | Tok/s 46,930
+Step 5000 | Loss 4.4519 | Tokens 81,920,000 | Tok/s 46,874
+Checkpoint saved: checkpoints_nepali_no_pos/nepali_no_pos_step_5000.pt
+Step 5100 | Loss 3.6462 | Tokens 83,558,400 | Tok/s 46,761
+Step 5200 | Loss 3.3603 | Tokens 85,196,800 | Tok/s 46,735
+Step 5300 | Loss 3.2841 | Tokens 86,835,200 | Tok/s 46,710
+Step 5400 | Loss 3.6721 | Tokens 88,473,600 | Tok/s 46,685
+Step 5500 | Loss 4.7266 | Tokens 90,112,000 | Tok/s 46,681
+Step 5600 | Loss 4.5954 | Tokens 91,750,400 | Tok/s 46,689
+Step 5700 | Loss 3.9785 | Tokens 93,388,800 | Tok/s 46,697
+Step 5800 | Loss 3.7752 | Tokens 95,027,200 | Tok/s 46,704
+Step 5900 | Loss 3.6665 | Tokens 96,665,600 | Tok/s 46,710
+Step 6000 | Loss 3.8336 | Tokens 98,304,000 | Tok/s 46,705
+Step 6100 | Loss 4.9517 | Tokens 99,942,400 | Tok/s 46,726
+Step 6200 | Loss 3.8505 | Tokens 101,580,800 | Tok/s 46,745
+Step 6300 | Loss 3.8132 | Tokens 103,219,200 | Tok/s 46,763
+Step 6400 | Loss 3.6666 | Tokens 104,857,600 | Tok/s 46,780
+Step 6500 | Loss 3.7918 | Tokens 106,496,000 | Tok/s 46,796
+Step 6600 | Loss 3.8317 | Tokens 108,134,400 | Tok/s 46,813
+Step 6700 | Loss 3.8589 | Tokens 109,772,800 | Tok/s 46,830
+Step 6800 | Loss 3.4659 | Tokens 111,411,200 | Tok/s 46,841
+Step 6900 | Loss 3.6892 | Tokens 113,049,600 | Tok/s 46,852
+Step 7000 | Loss 3.7029 | Tokens 114,688,000 | Tok/s 46,852
+Step 7100 | Loss 3.6027 | Tokens 116,326,400 | Tok/s 46,860
+Step 7200 | Loss 3.4288 | Tokens 117,964,800 | Tok/s 46,829
+Step 7300 | Loss 3.6070 | Tokens 119,603,200 | Tok/s 46,797
+Step 7400 | Loss 3.5164 | Tokens 121,241,600 | Tok/s 46,767
+Step 7500 | Loss 3.6375 | Tokens 122,880,000 | Tok/s 46,741
+Step 7600 | Loss 3.5226 | Tokens 124,518,400 | Tok/s 46,717
+Step 7700 | Loss 3.5018 | Tokens 126,156,800 | Tok/s 46,694
+Step 7800 | Loss 3.4664 | Tokens 127,795,200 | Tok/s 46,669
+Step 7900 | Loss 3.4395 | Tokens 129,433,600 | Tok/s 46,643
+Step 8000 | Loss 3.4385 | Tokens 131,072,000 | Tok/s 46,625
+Step 8100 | Loss 3.5371 | Tokens 132,710,400 | Tok/s 46,632
+Step 8200 | Loss 3.3309 | Tokens 134,348,800 | Tok/s 46,633
+Step 8300 | Loss 3.5361 | Tokens 135,987,200 | Tok/s 46,631
+Step 8400 | Loss 3.5019 | Tokens 137,625,600 | Tok/s 46,640
+Step 8500 | Loss 3.5183 | Tokens 139,264,000 | Tok/s 46,622
+Step 8600 | Loss 3.4873 | Tokens 140,902,400 | Tok/s 46,623
+Step 8700 | Loss 3.4378 | Tokens 142,540,800 | Tok/s 46,602
+Step 8800 | Loss 3.2706 | Tokens 144,179,200 | Tok/s 46,579
+Step 8900 | Loss 3.5233 | Tokens 145,817,600 | Tok/s 46,560
+Step 9000 | Loss 3.6136 | Tokens 147,456,000 | Tok/s 46,532
+Step 9100 | Loss 3.3930 | Tokens 149,094,400 | Tok/s 46,514
+Step 9200 | Loss 3.3693 | Tokens 150,732,800 | Tok/s 46,489
+Step 9300 | Loss 3.6079 | Tokens 152,371,200 | Tok/s 46,483
+Step 9400 | Loss 3.2056 | Tokens 154,009,600 | Tok/s 46,479
+Step 9500 | Loss 3.2583 | Tokens 155,648,000 | Tok/s 46,488
+Step 9600 | Loss 3.6180 | Tokens 157,286,400 | Tok/s 46,497
+Step 9700 | Loss 3.2182 | Tokens 158,924,800 | Tok/s 46,500
+Step 9800 | Loss 3.3057 | Tokens 160,563,200 | Tok/s 46,495
+Step 9900 | Loss 3.3517 | Tokens 162,201,600 | Tok/s 46,490
+Step 10000 | Loss 3.4131 | Tokens 163,840,000 | Tok/s 46,473
+Checkpoint saved: checkpoints_nepali_no_pos/nepali_no_pos_step_10000.pt
+Step 10100 | Loss 3.3836 | Tokens 165,478,400 | Tok/s 46,440
+Step 10200 | Loss 3.3362 | Tokens 167,116,800 | Tok/s 46,441
+Step 10300 | Loss 3.3757 | Tokens 168,755,200 | Tok/s 46,438
+Step 10400 | Loss 3.4067 | Tokens 170,393,600 | Tok/s 46,434
+Step 10500 | Loss 3.4376 | Tokens 172,032,000 | Tok/s 46,430
+Step 10600 | Loss 3.3570 | Tokens 173,670,400 | Tok/s 46,426
+Step 10700 | Loss 3.3781 | Tokens 175,308,800 | Tok/s 46,424
+Step 10800 | Loss 3.3931 | Tokens 176,947,200 | Tok/s 46,419
+Step 10900 | Loss 3.2849 | Tokens 178,585,600 | Tok/s 46,415
+Step 11000 | Loss 3.7324 | Tokens 180,224,000 | Tok/s 46,405
+Step 11100 | Loss 3.2539 | Tokens 181,862,400 | Tok/s 46,405
+Step 11200 | Loss 3.4713 | Tokens 183,500,800 | Tok/s 46,404
+Step 11300 | Loss 3.3383 | Tokens 185,139,200 | Tok/s 46,402
+Step 11400 | Loss 3.1871 | Tokens 186,777,600 | Tok/s 46,399
+Step 11500 | Loss 3.6235 | Tokens 188,416,000 | Tok/s 46,397
+Step 11600 | Loss 3.2653 | Tokens 190,054,400 | Tok/s 46,393
+Step 11700 | Loss 3.2011 | Tokens 191,692,800 | Tok/s 46,389
+Step 11800 | Loss 3.3370 | Tokens 193,331,200 | Tok/s 46,387
+Step 11900 | Loss 3.2338 | Tokens 194,969,600 | Tok/s 46,383
+Step 12000 | Loss 3.2532 | Tokens 196,608,000 | Tok/s 46,373
+Step 12100 | Loss 3.3534 | Tokens 198,246,400 | Tok/s 46,373
+Step 12200 | Loss 3.3591 | Tokens 199,884,800 | Tok/s 46,371
+Step 12300 | Loss 3.3908 | Tokens 201,523,200 | Tok/s 46,369
+Step 12400 | Loss 3.1738 | Tokens 203,161,600 | Tok/s 46,366
+Step 12500 | Loss 3.2292 | Tokens 204,800,000 | Tok/s 46,363
+Step 12600 | Loss 3.0277 | Tokens 206,438,400 | Tok/s 46,362
+Step 12700 | Loss 3.0877 | Tokens 208,076,800 | Tok/s 46,359
+Step 12800 | Loss 3.1860 | Tokens 209,715,200 | Tok/s 46,358
+Step 12900 | Loss 3.1327 | Tokens 211,353,600 | Tok/s 46,356
+Step 13000 | Loss 3.3739 | Tokens 212,992,000 | Tok/s 46,348
+Step 13100 | Loss 3.4959 | Tokens 214,630,400 | Tok/s 46,347
+Step 13200 | Loss 3.3793 | Tokens 216,268,800 | Tok/s 46,355
+Step 13300 | Loss 3.3761 | Tokens 217,907,200 | Tok/s 46,365
+Step 13400 | Loss 3.3470 | Tokens 219,545,600 | Tok/s 46,372
+Step 13500 | Loss 3.2204 | Tokens 221,184,000 | Tok/s 46,382
+Step 13600 | Loss 3.4925 | Tokens 222,822,400 | Tok/s 46,391
+Step 13700 | Loss 3.4287 | Tokens 224,460,800 | Tok/s 46,391
+Step 13800 | Loss 3.1013 | Tokens 226,099,200 | Tok/s 46,380
+Step 13900 | Loss 3.3357 | Tokens 227,737,600 | Tok/s 46,368
+Step 14000 | Loss 3.1680 | Tokens 229,376,000 | Tok/s 46,354
+Step 14100 | Loss 3.3833 | Tokens 231,014,400 | Tok/s 46,343
+Step 14200 | Loss 3.3595 | Tokens 232,652,800 | Tok/s 46,338
+Step 14300 | Loss 3.2394 | Tokens 234,291,200 | Tok/s 46,332
+Step 14400 | Loss 3.4233 | Tokens 235,929,600 | Tok/s 46,325
+Step 14500 | Loss 3.2246 | Tokens 237,568,000 | Tok/s 46,318
+Step 14600 | Loss 2.9878 | Tokens 239,206,400 | Tok/s 46,312
+Step 14700 | Loss 3.1402 | Tokens 240,844,800 | Tok/s 46,306
+Step 14800 | Loss 3.0072 | Tokens 242,483,200 | Tok/s 46,299
+Step 14900 | Loss 3.2761 | Tokens 244,121,600 | Tok/s 46,293
+Step 15000 | Loss 3.1003 | Tokens 245,760,000 | Tok/s 46,283
+Checkpoint saved: checkpoints_nepali_no_pos/nepali_no_pos_step_15000.pt
+Step 15100 | Loss 3.0576 | Tokens 247,398,400 | Tok/s 46,252
+Step 15200 | Loss 3.1857 | Tokens 249,036,800 | Tok/s 46,246
+Step 15300 | Loss 3.2758 | Tokens 250,675,200 | Tok/s 46,240
+Step 15400 | Loss 3.2547 | Tokens 252,313,600 | Tok/s 46,235
+Step 15500 | Loss 3.3377 | Tokens 253,952,000 | Tok/s 46,229
+Step 15600 | Loss 3.1329 | Tokens 255,590,400 | Tok/s 46,223
+Step 15700 | Loss 3.2201 | Tokens 257,228,800 | Tok/s 46,224
+Step 15800 | Loss 3.2117 | Tokens 258,867,200 | Tok/s 46,235
+Step 15900 | Loss 3.2613 | Tokens 260,505,600 | Tok/s 46,245
+Step 16000 | Loss 3.2674 | Tokens 262,144,000 | Tok/s 46,249
+Step 16100 | Loss 3.3636 | Tokens 263,782,400 | Tok/s 46,238
+Step 16200 | Loss 3.1801 | Tokens 265,420,800 | Tok/s 46,220
+Step 16300 | Loss 3.2937 | Tokens 267,059,200 | Tok/s 46,203
+Step 16400 | Loss 3.1279 | Tokens 268,697,600 | Tok/s 46,187
+Step 16500 | Loss 3.1586 | Tokens 270,336,000 | Tok/s 46,170
+Step 16600 | Loss 3.2290 | Tokens 271,974,400 | Tok/s 46,156
+Step 16700 | Loss 3.2683 | Tokens 273,612,800 | Tok/s 46,142
+Step 16800 | Loss 3.2920 | Tokens 275,251,200 | Tok/s 46,126
+Step 16900 | Loss 2.9971 | Tokens 276,889,600 | Tok/s 46,111
+Step 17000 | Loss 3.1256 | Tokens 278,528,000 | Tok/s 46,093
+Step 17100 | Loss 3.0319 | Tokens 280,166,400 | Tok/s 46,080
+Step 17200 | Loss 3.2048 | Tokens 281,804,800 | Tok/s 46,067
+Step 17300 | Loss 3.0585 | Tokens 283,443,200 | Tok/s 46,056
+Step 17400 | Loss 3.1868 | Tokens 285,081,600 | Tok/s 46,045
+Step 17500 | Loss 3.0364 | Tokens 286,720,000 | Tok/s 46,034
+Step 17600 | Loss 3.2291 | Tokens 288,358,400 | Tok/s 46,022
+Step 17700 | Loss 3.2669 | Tokens 289,996,800 | Tok/s 46,011
+Step 17800 | Loss 3.1655 | Tokens 291,635,200 | Tok/s 46,000
+Step 17900 | Loss 3.4815 | Tokens 293,273,600 | Tok/s 45,989
+Step 18000 | Loss 2.9102 | Tokens 294,912,000 | Tok/s 45,974
+Step 18100 | Loss 3.0564 | Tokens 296,550,400 | Tok/s 45,965
+Step 18200 | Loss 3.1407 | Tokens 298,188,800 | Tok/s 45,954
+Step 18300 | Loss 3.0957 | Tokens 299,827,200 | Tok/s 45,944
+Step 18400 | Loss 3.2865 | Tokens 301,465,600 | Tok/s 45,934
+Step 18500 | Loss 3.0460 | Tokens 303,104,000 | Tok/s 45,924
+Step 18600 | Loss 3.3100 | Tokens 304,742,400 | Tok/s 45,915
+Step 18700 | Loss 3.1426 | Tokens 306,380,800 | Tok/s 45,905
+Step 18800 | Loss 3.1095 | Tokens 308,019,200 | Tok/s 45,895
+Step 18900 | Loss 2.9851 | Tokens 309,657,600 | Tok/s 45,885
+Step 19000 | Loss 3.1277 | Tokens 311,296,000 | Tok/s 45,872
+Step 19100 | Loss 3.0343 | Tokens 312,934,400 | Tok/s 45,864
+Step 19200 | Loss 3.2399 | Tokens 314,572,800 | Tok/s 45,855
+Step 19300 | Loss 2.9497 | Tokens 316,211,200 | Tok/s 45,846
+Step 19400 | Loss 3.2822 | Tokens 317,849,600 | Tok/s 45,837
+Step 19500 | Loss 3.0249 | Tokens 319,488,000 | Tok/s 45,828
+Step 19600 | Loss 3.2249 | Tokens 321,126,400 | Tok/s 45,819
+Step 19700 | Loss 3.2836 | Tokens 322,764,800 | Tok/s 45,809
+Step 19800 | Loss 3.2999 | Tokens 324,403,200 | Tok/s 45,799
+Step 19900 | Loss 3.2474 | Tokens 326,041,600 | Tok/s 45,791
+Step 20000 | Loss 3.3902 | Tokens 327,680,000 | Tok/s 45,778
+Checkpoint saved: checkpoints_nepali_no_pos/nepali_no_pos_step_20000.pt
+Step 20100 | Loss 3.2239 | Tokens 329,318,400 | Tok/s 45,749
+Step 20200 | Loss 2.9687 | Tokens 330,956,800 | Tok/s 45,741
+Step 20300 | Loss 2.9791 | Tokens 332,595,200 | Tok/s 45,735
+Step 20400 | Loss 3.2464 | Tokens 334,233,600 | Tok/s 45,729
+Step 20500 | Loss 3.2434 | Tokens 335,872,000 | Tok/s 45,724
+Step 20600 | Loss 3.2571 | Tokens 337,510,400 | Tok/s 45,720
+Step 20700 | Loss 3.2088 | Tokens 339,148,800 | Tok/s 45,722
+Step 20800 | Loss 3.0545 | Tokens 340,787,200 | Tok/s 45,721
+Step 20900 | Loss 3.1859 | Tokens 342,425,600 | Tok/s 45,720
+Step 21000 | Loss 3.1530 | Tokens 344,064,000 | Tok/s 45,720
+Step 21100 | Loss 3.3181 | Tokens 345,702,400 | Tok/s 45,725
+Step 21200 | Loss 3.5485 | Tokens 347,340,800 | Tok/s 45,726
+Step 21300 | Loss 3.2435 | Tokens 348,979,200 | Tok/s 45,733
+Step 21400 | Loss 3.1172 | Tokens 350,617,600 | Tok/s 45,738
+Step 21500 | Loss 3.3946 | Tokens 352,256,000 | Tok/s 45,741
+Step 21600 | Loss 3.3002 | Tokens 353,894,400 | Tok/s 45,743
+Step 21700 | Loss 3.0347 | Tokens 355,532,800 | Tok/s 45,752
+Step 21800 | Loss 3.0310 | Tokens 357,171,200 | Tok/s 45,758
+Step 21900 | Loss 3.2275 | Tokens 358,809,600 | Tok/s 45,764
+Step 22000 | Loss 3.1731 | Tokens 360,448,000 | Tok/s 45,763
+Step 22100 | Loss 3.1535 | Tokens 362,086,400 | Tok/s 45,766
+Step 22200 | Loss 3.1643 | Tokens 363,724,800 | Tok/s 45,772
+Step 22300 | Loss 3.0591 | Tokens 365,363,200 | Tok/s 45,780
+Step 22400 | Loss 3.2490 | Tokens 367,001,600 | Tok/s 45,788
+Step 22500 | Loss 3.1058 | Tokens 368,640,000 | Tok/s 45,797
+Step 22600 | Loss 2.9668 | Tokens 370,278,400 | Tok/s 45,803
+Step 22700 | Loss 3.0738 | Tokens 371,916,800 | Tok/s 45,808
+Step 22800 | Loss 3.0961 | Tokens 373,555,200 | Tok/s 45,814
+Step 22900 | Loss 3.2767 | Tokens 375,193,600 | Tok/s 45,820
+Step 23000 | Loss 3.2302 | Tokens 376,832,000 | Tok/s 45,824
+Step 23100 | Loss 2.9560 | Tokens 378,470,400 | Tok/s 45,832
+Step 23200 | Loss 3.0902 | Tokens 380,108,800 | Tok/s 45,840
+Step 23300 | Loss 3.2326 | Tokens 381,747,200 | Tok/s 45,847
+Step 23400 | Loss 3.1649 | Tokens 383,385,600 | Tok/s 45,854
+Step 23500 | Loss 3.2099 | Tokens 385,024,000 | Tok/s 45,861
+Step 23600 | Loss 3.0608 | Tokens 386,662,400 | Tok/s 45,869
+Step 23700 | Loss 3.1225 | Tokens 388,300,800 | Tok/s 45,876
+Step 23800 | Loss 3.2352 | Tokens 389,939,200 | Tok/s 45,882
+Step 23900 | Loss 3.1950 | Tokens 391,577,600 | Tok/s 45,889
+Step 24000 | Loss 3.1288 | Tokens 393,216,000 | Tok/s 45,893
+Step 24100 | Loss 3.2953 | Tokens 394,854,400 | Tok/s 45,901
+Step 24200 | Loss 3.0106 | Tokens 396,492,800 | Tok/s 45,908
+Step 24300 | Loss 2.9761 | Tokens 398,131,200 | Tok/s 45,914
+Step 24400 | Loss 2.8899 | Tokens 399,769,600 | Tok/s 45,920
+Step 24500 | Loss 3.1890 | Tokens 401,408,000 | Tok/s 45,913
+Step 24600 | Loss 2.9487 | Tokens 403,046,400 | Tok/s 45,908
+Step 24700 | Loss 3.1490 | Tokens 404,684,800 | Tok/s 45,906
+Step 24800 | Loss 3.0562 | Tokens 406,323,200 | Tok/s 45,900
+Step 24900 | Loss 3.0768 | Tokens 407,961,600 | Tok/s 45,891
+Step 25000 | Loss 3.1542 | Tokens 409,600,000 | Tok/s 45,881
+Checkpoint saved: checkpoints_nepali_no_pos/nepali_no_pos_step_25000.pt
+Step 25100 | Loss 3.2714 | Tokens 411,238,400 | Tok/s 45,857
+Step 25200 | Loss 3.3000 | Tokens 412,876,800 | Tok/s 45,850
+Step 25300 | Loss 3.2840 | Tokens 414,515,200 | Tok/s 45,846
+Step 25400 | Loss 3.1514 | Tokens 416,153,600 | Tok/s 45,843
+Step 25500 | Loss 3.0363 | Tokens 417,792,000 | Tok/s 45,836
+Step 25600 | Loss 3.1232 | Tokens 419,430,400 | Tok/s 45,828
+Step 25700 | Loss 3.0859 | Tokens 421,068,800 | Tok/s 45,821
+Step 25800 | Loss 2.9961 | Tokens 422,707,200 | Tok/s 45,813
+Step 25900 | Loss 3.1666 | Tokens 424,345,600 | Tok/s 45,806
+Step 26000 | Loss 3.0432 | Tokens 425,984,000 | Tok/s 45,795
+Step 26100 | Loss 3.4893 | Tokens 427,622,400 | Tok/s 45,789
+Step 26200 | Loss 3.0109 | Tokens 429,260,800 | Tok/s 45,782
+Step 26300 | Loss 3.2044 | Tokens 430,899,200 | Tok/s 45,775
+Step 26400 | Loss 2.9847 | Tokens 432,537,600 | Tok/s 45,768
+Step 26500 | Loss 3.1359 | Tokens 434,176,000 | Tok/s 45,761
+Step 26600 | Loss 3.0122 | Tokens 435,814,400 | Tok/s 45,754
+Step 26700 | Loss 3.2506 | Tokens 437,452,800 | Tok/s 45,747
+Step 26800 | Loss 2.8147 | Tokens 439,091,200 | Tok/s 45,739
+Step 26900 | Loss 3.2746 | Tokens 440,729,600 | Tok/s 45,741
+Step 27000 | Loss 3.2209 | Tokens 442,368,000 | Tok/s 45,739
+Step 27100 | Loss 3.1013 | Tokens 444,006,400 | Tok/s 45,737
+Step 27200 | Loss 3.0693 | Tokens 445,644,800 | Tok/s 45,735
+Step 27300 | Loss 3.1342 | Tokens 447,283,200 | Tok/s 45,732
+Step 27400 | Loss 3.0395 | Tokens 448,921,600 | Tok/s 45,730
+Step 27500 | Loss 3.1328 | Tokens 450,560,000 | Tok/s 45,727
+Step 27600 | Loss 3.0559 | Tokens 452,198,400 | Tok/s 45,725
+Step 27700 | Loss 3.0428 | Tokens 453,836,800 | Tok/s 45,726
+Step 27800 | Loss 3.1530 | Tokens 455,475,200 | Tok/s 45,735
+Step 27900 | Loss 3.0319 | Tokens 457,113,600 | Tok/s 45,739
+Step 28000 | Loss 3.1056 | Tokens 458,752,000 | Tok/s 45,733
+Step 28100 | Loss 3.0872 | Tokens 460,390,400 | Tok/s 45,728
+Step 28200 | Loss 3.0956 | Tokens 462,028,800 | Tok/s 45,722
+Step 28300 | Loss 2.9633 | Tokens 463,667,200 | Tok/s 45,718
+Step 28400 | Loss 3.1688 | Tokens 465,305,600 | Tok/s 45,712
+Step 28500 | Loss 3.3165 | Tokens 466,944,000 | Tok/s 45,707
+Step 28600 | Loss 3.3841 | Tokens 468,582,400 | Tok/s 45,706
+Step 28700 | Loss 3.0925 | Tokens 470,220,800 | Tok/s 45,704
+Step 28800 | Loss 3.1120 | Tokens 471,859,200 | Tok/s 45,700
+Step 28900 | Loss 3.1854 | Tokens 473,497,600 | Tok/s 45,698
+Step 29000 | Loss 3.0476 | Tokens 475,136,000 | Tok/s 45,694
+Step 29100 | Loss 3.0135 | Tokens 476,774,400 | Tok/s 45,695
+Step 29200 | Loss 3.2043 | Tokens 478,412,800 | Tok/s 45,693
+Step 29300 | Loss 3.3603 | Tokens 480,051,200 | Tok/s 45,690
+Step 29400 | Loss 3.1596 | Tokens 481,689,600 | Tok/s 45,691
+Step 29500 | Loss 3.0346 | Tokens 483,328,000 | Tok/s 45,686
+Step 29600 | Loss 3.1708 | Tokens 484,966,400 | Tok/s 45,682
+Step 29700 | Loss 3.1300 | Tokens 486,604,800 | Tok/s 45,678
+Step 29800 | Loss 3.2890 | Tokens 488,243,200 | Tok/s 45,674
+Step 29900 | Loss 3.0784 | Tokens 489,881,600 | Tok/s 45,671
+Step 30000 | Loss 3.0731 | Tokens 491,520,000 | Tok/s 45,666
+Checkpoint saved: checkpoints_nepali_no_pos/nepali_no_pos_step_30000.pt
+Step 30100 | Loss 3.1896 | Tokens 493,158,400 | Tok/s 45,649
+Step 30200 | Loss 3.1757 | Tokens 494,796,800 | Tok/s 45,646
+Step 30300 | Loss 3.1370 | Tokens 496,435,200 | Tok/s 45,642
+Step 30400 | Loss 2.8218 | Tokens 498,073,600 | Tok/s 45,638
+Step 30500 | Loss 3.1262 | Tokens 499,712,000 | Tok/s 45,634
+Step 30600 | Loss 3.2179 | Tokens 501,350,400 | Tok/s 45,630
+Checkpoint saved: checkpoints_nepali_no_pos/nepali_no_pos_step_30600.pt
+Training finished at step 30600.
+Rank 0: process group destroyed, exiting cleanly.
+Rank 3: process group destroyed, exiting cleanly.
+Rank 2: process group destroyed, exiting cleanly.
+Rank 1: process group destroyed, exiting cleanly.
